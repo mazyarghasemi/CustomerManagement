@@ -1,0 +1,46 @@
+﻿@{
+    ViewData["Title"] = "مدیریت مشتریان";
+}
+
+<div class="home-container">
+
+    <section class="welcome-section">
+        <h1>به سیستم مدیریت مشتریان خوش آمدید</h1>
+
+        <p>
+            با استفاده از این سامانه می‌توانید اطلاعات مشتریان خود را
+            به‌سادگی ثبت، مشاهده، ویرایش و مدیریت کنید.
+        </p>
+
+        <a asp-controller="Customers"
+           asp-action="Index"
+           class="btn btn-primary">
+            ورود به مدیریت مشتریان
+        </a>
+    </section>
+
+    <section class="features-section">
+
+        <div class="feature-card">
+            <h3>ثبت مشتری</h3>
+            <p>افزودن اطلاعات مشتریان جدید به سیستم</p>
+        </div>
+
+        <div class="feature-card">
+            <h3>مشاهده مشتریان</h3>
+            <p>مشاهده و بررسی فهرست مشتریان ثبت‌شده</p>
+        </div>
+
+        <div class="feature-card">
+            <h3>ویرایش اطلاعات</h3>
+            <p>به‌روزرسانی اطلاعات مشتریان</p>
+        </div>
+
+        <div class="feature-card">
+            <h3>حذف مشتری</h3>
+            <p>حذف اطلاعات مشتریان از سیستم</p>
+        </div>
+
+    </section>
+
+</div>
